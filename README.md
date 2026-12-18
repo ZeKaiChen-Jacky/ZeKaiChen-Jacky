@@ -20,7 +20,7 @@ I study **3D human–object interaction (HOI)**. In a generated suitcase carry, 
 
 ### Research notes · 科研记录
 
-**[When contact looks right but placement goes wrong](./research/hoi/)** · [中文版](https://github.com/ZeKaiChen-Jacky/ZeKaiChen-Jacky/blob/main/research/hoi/README.zh-CN.md)<br>
+**[When contact looks right but placement goes wrong](https://github.com/ZeKaiChen-Jacky/ZeKaiChen-Jacky/tree/main/research/hoi)**<br>
 DecHOI evaluation with public weights, 482 sequences and 13 object types. A closer look at what contact F1 can tell us about a manipulation task.
 
 **[手碰到了，物体就放对了吗？](https://github.com/ZeKaiChen-Jacky/ZeKaiChen-Jacky/blob/main/research/hoi/README.zh-CN.md)** 用公开权重复现 DecHOI 评测，记录接触分数与物体终点误差之间的差异。
