@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 308" width="860" height="308" role="img" aria-labelledby="title desc">
+<title id="title">Final position error when contact F1 is at least 0.90</title>
+<desc id="desc">Of 150 motions, 46 were within 5 cm, 69 above 5 through 10 cm, 24 above 10 through 15 cm, and 11 above 15 cm.</desc>
+<rect width="860" height="308" rx="12" fill="#f4f8fb"/>
+<g font-family="Arial, sans-serif" fill="#18334a">
+<text x="30" y="42" font-size="24" font-weight="bold">Where did the object end up?</text>
+<text x="30" y="72" font-size="17">150 motions with contact F1 ≥ 0.90</text>
+<text x="826" y="72" font-size="17" text-anchor="end" fill="#b13f19" font-weight="bold">35 exceeded 10 cm</text>
+<text x="30" y="114" font-size="17">0 to 5 cm</text>
+<rect x="164" y="96" width="391.0" height="24" rx="3" fill="#08766e"/>
+<text x="567.0" y="114" font-weight="bold" font-size="18" fill="#08766e">46</text>
+<text x="30" y="159" font-size="17">&gt;5 to 10 cm</text>
+<rect x="164" y="141" width="586.5" height="24" rx="3" fill="#08766e"/>
+<text x="762.5" y="159" font-weight="bold" font-size="18" fill="#08766e">69</text>
+<text x="30" y="204" font-size="17">&gt;10 to 15 cm</text>
+<rect x="164" y="186" width="204.0" height="24" rx="3" fill="#bd4c24"/>
+<text x="380.0" y="204" font-weight="bold" font-size="18" fill="#bd4c24">24</text>
+<text x="30" y="249" font-size="17">&gt;15 cm</text>
+<rect x="164" y="231" width="93.5" height="24" rx="3" fill="#bd4c24"/>
+<text x="269.5" y="249" font-weight="bold" font-size="18" fill="#bd4c24">11</text>
+<text x="30" y="286" font-size="15" fill="#456074">Final position error (cm). Bar labels count motion sequences. Cutoffs chosen after evaluation.</text>
+</g></svg>

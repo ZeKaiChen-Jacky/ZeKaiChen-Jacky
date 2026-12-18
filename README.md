@@ -14,9 +14,16 @@ Hi, I'm **ZeKaiChen (Jacky / 陈泽楷)**, an undergraduate at the **School of S
 
 你好，我是 **陈泽楷（ZeKaiChen / Jacky）**，中山大学 **软件工程学院2025级本科生**，目前在 [**智能科学与系统实验室（iSEE）**](https://www.isee-ai.cn/)参与本科生科研，导师为 [**郑伟诗教授**](https://www.isee-ai.cn/~zhwshi/)。
 
-My current research focuses on **3D human motion generation** and **human–object interaction (HOI)**. I am working on model improvements and experimental evaluation, exploring how to better model the relationship between human movement and object behavior.
+I study **3D human–object interaction (HOI)**. In a generated suitcase carry, I look at how the hand moves relative to the handle, how smoothly the person moves and where the suitcase ends up.
 
-目前，我主要研究 **三维人体动作生成与人—物交互**，正在进行模型改进和实验验证，关注如何更好地建模人与物体之间的运动关系与交互合理性。
+我在研究**三维人–物交互动作生成**。比如生成一段提行李箱的动作，我会分别看手有没有握稳、动作是否连续，以及箱子最后到了哪里。
+
+### Research notes · 科研记录
+
+**[When contact looks right but placement goes wrong](./research/hoi/)** · [中文版](https://github.com/ZeKaiChen-Jacky/ZeKaiChen-Jacky/blob/main/research/hoi/README.zh-CN.md)<br>
+DecHOI evaluation with public weights, 482 sequences and 13 object types. A closer look at what contact F1 can tell us about a manipulation task.
+
+**[手碰到了，物体就放对了吗？](https://github.com/ZeKaiChen-Jacky/ZeKaiChen-Jacky/blob/main/research/hoi/README.zh-CN.md)** 用公开权重复现 DecHOI 评测，记录接触分数与物体终点误差之间的差异。
 
 ### How I got here · 从体育科技到动作研究
 
